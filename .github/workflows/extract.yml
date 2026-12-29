@@ -24,7 +24,7 @@ jobs:
           fi
           echo "Source: $src"
           ls -la "$src"
-          rsync -a --delete --exclude='.github' --exclude='*.zip' "$src"/ ./
+          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='*.zip' "$src"/ ./
           rm -f *.zip
           touch .nojekyll
           git config user.name "github-actions[bot]"
